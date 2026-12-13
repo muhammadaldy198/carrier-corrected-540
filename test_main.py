@@ -17,7 +17,7 @@ alcohol = round(8.50 + 0.40, 2)
 assert aromatics == 1.10 and alcohol == 8.90, (aromatics, alcohol)
 assert round(aromatics + alcohol, 2) == 10.00
 assert round(aromatics / 10.00 * 100, 1) == 11.0
-for tok in ["ambroxan 10% 0.45ml", "0.05ml ambroxan + 0.40ml carrier", "cedarwood 0.15ml", "fir balsam 0.12ml", "oakmoss 0.08ml", "cane 0.15ml", "amberwood 0.30ml", "ambergris 0.15ml", "jasmine 0.03ml", "saffron 0.07ml", "8.50ml alcohol", "aromatics 1.10ml", "alcohol 8.90ml", "total 10.00ml", "Seal dark 20C 4wk", "Chill 24h filter", "Patch-test forearm 24h", "2 sprays pulses", "store dark", "amberwood first = settled"]:
+for tok in ["ambroxan 10% 0.45ml", "0.05ml ambroxan + 0.40ml carrier", "cedarwood 0.15ml", "fir balsam 0.12ml", "oakmoss 0.08ml", "cane 0.15ml", "amberwood 0.30ml", "ambergris 0.15ml", "jasmine 0.03ml", "saffron 0.07ml", "8.50ml alcohol", "aromatics 1.10ml", "alcohol 8.90ml", "total 10.00ml", "Seal dark 20C 4wk", "Chill 24h filter", "Patch-test forearm 24h", "2 sprays pulses", "store dark", "amberwood first = settled", "11%"]:
     assert tok in TEXT, tok
 # banned axes absent as mechanisms
 for bad in ["steep", "strain", "dissolve", "50%", "neckfill", "hazy", "warm-dose", "label-lock", "staged-join", "late-", "aerate", "tare"]:
